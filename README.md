@@ -1,76 +1,60 @@
-# 🎫 RifasPlus — Sistema Integral de Gestión y Automatización de Rifas
-
 <div align="center">
-  <img src="./src/assets/RifasPlus.png" alt="RifasPlus Logo" width="300" />
-  <p><strong>La plataforma definitiva para la administración, control comercial y automatización de sorteos online con integración de mensajería y respaldo en la nube.</strong></p>
 
-  [![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)](https://react.dev/)
-  [![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)](https://tailwindcss.com/)
-  [![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
-  [![Status](https://img.shields.io/badge/Status-Production--Ready-brightgreen?style=for-the-badge)]()
+<img src="./src/assets/RifasPlus.png" alt="RifasPlus" width="260" />
+
+# RifasPlus
+
+Sistema de gestión de rifas en línea: venta y control de boletos, cobranza por WhatsApp, emisión de tickets digitales y estadísticas de ventas, con los datos respaldados en la nube.
+
+[![Ver sitio](https://img.shields.io/badge/Ver_sitio-rifasplus-3D5CE0?style=for-the-badge&logo=vercel&logoColor=white)](https://rifasplus.vercel.app)
+
+![React](https://img.shields.io/badge/React_19-0D233A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-0D233A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
+![Supabase](https://img.shields.io/badge/Supabase-0D233A?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
+
 </div>
 
----
+## Vista previa
 
-## Vista Previa del Sistema
+<table>
+  <tr>
+    <td align="center"><img src="./readmesito/paneldecontrol.jpg" alt="Panel de control" /><br /><sub><b>Panel de control</b>: ingresos, boletos vendidos y actividad reciente</sub></td>
+    <td align="center"><img src="./readmesito/mapatickets.jpg" alt="Mapa de tickets" /><br /><sub><b>Mapa de tickets</b>: disponibles, apartados, abonados y pagados</sub></td>
+  </tr>
+</table>
 
-### Panel de Control General
-Administración centralizada con métricas clave, ingresos totales, boletos vendidos y control de actividades recientes en tiempo real.
-<br /><br />
-<div align="center">
-  <img src="./readmesito/paneldecontrol.jpg" alt="Mapa Interactivo de Tickets" width="90%" style="border-radius: 10px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);" />
-</div>
-<br />
+## Funcionalidades
 
-### Mapa Interactivo de Tickets
-  <p>Grilla dinámica e interactiva de boletos en tiempo real. Permite visualizar de forma intuitiva el estado de cada número (Disponibles, Apartados, Pagados y Abonados).</p>
-  <br /><br />
-  <div align="center">
-  <img src="./readmesito/mapatickets.jpg" alt="Mapa Interactivo de Tickets" width="90%" style="border-radius: 10px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);" />
-</div>
-<br />
+- **Cobranza por WhatsApp:** mensajes personalizados según el estado de cada compra, desde el recordatorio de pago pendiente hasta la confirmación del pago recibido, con plantillas configurables.
+- **Tickets digitales:** al confirmarse el pago se genera una imagen del boleto, lista para enviarla al participante.
+- **Panel de tickets:** cambio de estado con un clic, copia de los datos del boleto en texto y vista previa de su imagen.
+- **Jugadores:** historial de compras por participante, con filtros por frecuencia de juego y total acumulado.
+- **Configuración del negocio:** datos de la empresa, cuentas bancarias, pago móvil y transferencias, y mensajes predeterminados.
 
----
+## Módulos
 
-## Características Principales e Innovaciones
+| Módulo | Descripción |
+|---|---|
+| Dashboard | Resumen de ingresos, boletos vendidos y los 5 mayores compradores del mes |
+| Rifas | Sorteos activos y finalizados, con la comunicación integrada |
+| Tickets | Grilla para marcar estados, copiar datos y previsualizar boletos |
+| Jugadores | Directorio de clientes con sus métricas de compra |
+| Estadísticas | Gráficos de ventas en el tiempo, conversión y distribución por estado |
+| Configuración | Mensajes tipo, métodos de pago y datos de la empresa |
 
-### ⚙️ Módulo Centralizado de Notificaciones y CRM (WhatsApp Automation)
-El sistema elimina la gestión manual de cobranza mediante un motor de comunicación integrado:
-- **Ciclo de Estados por Cliente:** Envío automatizado de alertas personalizadas según la fase de compra (Recordatorio de Pago Pendiente ➔ Confirmación de Recibo Procesado).
-- **Generador Gráfico de Tickets:** Al concretarse el pago, la plataforma renderiza de forma nativa un **ticket digital con imagen personalizada**, listo para ser compartido.
-- **Integración Directa con WhatsApp:** Despacho rápido de comprobantes y plantillas de texto optimizadas directamente al chat del participante.
+## Tecnologías
 
-### 🗂️ Panel Maestro de Tickets
-Un centro de control exclusivo para la auditoría de fracciones:
-- **Gestión de Estados Instantánea:** Permite conmutar números a "Pagado" con un solo clic.
-- **Portapapeles Avanzado:** Funciones rápidas para copiar la data del ticket en texto plano o previsualizar el diseño gráfico del boleto emitido.
+| Tecnología | Uso |
+|---|---|
+| React 19 y Vite | Interfaz y entorno de desarrollo |
+| Tailwind CSS 4 | Estilos y diseño adaptable |
+| Supabase | Base de datos y respaldo en la nube |
+| Recharts | Gráficos de estadísticas |
+| html-to-image y html2canvas | Generación de la imagen de cada ticket |
 
-### 👥 Base de Datos de Jugadores
-- Historial exhaustivo de compras indexado por participante.
-- Filtros rápidos para reconocer la frecuencia de juego y transacciones acumuladas.
+## Autores
 
-### 🛠️ Configuración Global de Empresa
-Panel administrativo avanzado para moldear la identidad del negocio:
-- **Personalización de Marca:** Ajustes del perfil comercial y datos de contacto de la organización.
-- **Pasarelas y Métratos de Pago:** Configuración dinámica de cuentas, bancos y opciones de pago móvil/transferencias.
-- **Configurador de Plantillas:** Sistema de macros para precargar los mensajes predeterminados que se dispararán por WhatsApp.
+Desarrollado por **Rúbel Maneiro** y **Sneider Araque**.
 
----
-
-## Módulos del Sistema
-
-| Módulo | Descripción Funcional |
-| :--- | :--- |
-| **Dashboard** | Resumen analítico instantáneo, ingresos brutos y Top 5 de compradores del mes. |
-| **Rifas** | Catálogo de sorteos activos y finalizados con flujos de comunicación integrados. |
-| **Tickets Panel** | Grilla administrativa para copiar, marcar estados y previsualizar imágenes de boletos. |
-| **Jugadores** | Directorio integral de clientes con métricas individuales de consumo. |
-| **Estadísticas** | Gráficos temporales de conversión, eficiencia de ventas y distribución porcentual. |
-| **Configuración** | Gestión de mensajes tipo, pasarelas de pago y datos maestros de la firma. |
-
-## Créditos
-Desarrollado por:
-* [@rmaneiro28](https://github.com/rmaneiro28)
-* [@Sneider22](https://github.com/Sneider22)
-
-
+[![GitHub](https://img.shields.io/badge/GitHub-rmaneiro28-0D233A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rmaneiro28)
+[![GitHub](https://img.shields.io/badge/GitHub-Sneider22-0D233A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sneider22)

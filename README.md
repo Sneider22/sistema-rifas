@@ -6,11 +6,11 @@
 
 Sistema de gestión de rifas en línea: venta y control de boletos, cobranza por WhatsApp, emisión de tickets digitales y estadísticas de ventas, con los datos respaldados en la nube.
 
-[![Ver sitio](https://img.shields.io/badge/Ver_sitio-rifasplus-3D5CE0?style=for-the-badge&logo=vercel&logoColor=white)](https://rifasplus.vercel.app)
+[![Ver sitio](docs/badges/ver-sitio-rifasplus.svg)](https://rifasplus.vercel.app)
 
-![React](https://img.shields.io/badge/React_19-0D233A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS_4-0D233A?style=for-the-badge&logo=tailwindcss&logoColor=38BDF8)
-![Supabase](https://img.shields.io/badge/Supabase-0D233A?style=for-the-badge&logo=supabase&logoColor=3ECF8E)
+![React](docs/badges/react-19.svg)
+![Tailwind CSS](docs/badges/tailwind-css-4.svg)
+![Supabase](docs/badges/supabase.svg)
 
 </div>
 
@@ -56,5 +56,5 @@ Sistema de gestión de rifas en línea: venta y control de boletos, cobranza por
 
 Desarrollado por **Rúbel Maneiro** y **Sneider Araque**.
 
-[![GitHub](https://img.shields.io/badge/GitHub-rmaneiro28-0D233A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/rmaneiro28)
-[![GitHub](https://img.shields.io/badge/GitHub-Sneider22-0D233A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Sneider22)
+[![GitHub](docs/badges/github-rmaneiro28.svg)](https://github.com/rmaneiro28)
+[![GitHub](docs/badges/github-sneider22.svg)](https://github.com/Sneider22)
